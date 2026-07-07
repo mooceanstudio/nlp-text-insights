@@ -26,9 +26,9 @@ def test_scores_are_descending(article):
 
 
 def test_min_length_filter():
-    text = "AI is a big topic. AI models learn from data and data is king."
+    text = "Go is a big topic. Go tools learn from data and data is king."
     terms = {k.term for k in extract_keywords(text, top_k=10, min_length=3)}
-    assert "ai" not in terms  # too short
+    assert "go" not in terms  # too short
     assert "data" in terms
 
 
